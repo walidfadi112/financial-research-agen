@@ -1,0 +1,7 @@
+{
+  "empreinte": "3ea17426e0ee6d7b",
+  "gabarit": "Selon la {METHODE}, l'action vaut {VALEUR} pour un cours de {PRIX}, soit un potentiel de {POTENTIEL} : le titre ressort sous-évalué.",
+  "origine": "rédigé par qwen2.5:7b, chiffres insérés par le code",
+  "modele": "qwen2.5:7b",
+  "redige_le": "2026-12-15T01:30:15"
+}

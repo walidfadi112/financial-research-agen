@@ -1,0 +1,157 @@
+{
+  "version": "0.3.0",
+  "concepts": {
+    "cours": {
+      "libelle": "Cours de l'action",
+      "nature": "prix",
+      "periode": "instant",
+      "unite": "devise_par_action",
+      "definition": "Dernier prix de l'action sur sa place de cotation principale",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "currentPrice"
+      },
+      "devise_source": "cotation"
+    },
+    "devise": {
+      "libelle": "Devise de cotation",
+      "nature": "attribut",
+      "periode": null,
+      "unite": null,
+      "definition": "Devise dans laquelle le cours est exprimé (attention : GBp = pence, 1/100 de GBP)",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "currency"
+      }
+    },
+    "nombre_actions": {
+      "libelle": "Nombre d'actions en circulation",
+      "nature": "stock",
+      "periode": "instant",
+      "unite": "actions",
+      "definition": "Actions émises moins actions auto-détenues",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "sharesOutstanding"
+      }
+    },
+    "capitalisation": {
+      "libelle": "Capitalisation boursière",
+      "nature": "stock",
+      "periode": "instant",
+      "unite": "devise",
+      "formule": "cours * nombre_actions",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "marketCap"
+      },
+      "devise_source": "cotation"
+    },
+    "fonds_propres_totaux": {
+      "libelle": "Fonds propres totaux",
+      "nature": "stock",
+      "periode": "instant",
+      "unite": "devise",
+      "formule": "fonds_propres_part_groupe + interets_minoritaires",
+      "definition": "Capitaux propres, part du groupe + intérêts minoritaires",
+      "sources": {
+        "xbrl": [
+          "ifrs-full:Equity",
+          "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+        ],
+        "yahoo": null
+      },
+      "nom_graphe": "fonds_propres",
+      "devise_source": "comptable"
+    },
+    "fonds_propres_part_groupe": {
+      "libelle": "Fonds propres part du groupe",
+      "nature": "stock",
+      "periode": "instant",
+      "unite": "devise",
+      "definition": "Capitaux propres revenant aux actionnaires de la société mère",
+      "sources": {
+        "xbrl": [
+          "ifrs-full:EquityAttributableToOwnersOfParent",
+          "us-gaap:StockholdersEquity"
+        ],
+        "yahoo": null
+      },
+      "nom_graphe": "fonds_propres_part_groupe",
+      "devise_source": "comptable"
+    },
+    "interets_minoritaires": {
+      "libelle": "Intérêts minoritaires",
+      "nature": "stock",
+      "periode": "instant",
+      "unite": "devise",
+      "definition": "Part des capitaux propres des filiales détenue par d'autres actionnaires",
+      "sources": {
+        "xbrl": [
+          "ifrs-full:NoncontrollingInterests",
+          "us-gaap:MinorityInterest"
+        ],
+        "yahoo": null
+      },
+      "nom_graphe": "interets_minoritaires",
+      "devise_source": "comptable"
+    },
+    "resultat_net": {
+      "libelle": "Résultat net",
+      "nature": "flux",
+      "periode": "duree",
+      "unite": "devise",
+      "definition": "Bénéfice de la période, minoritaires compris",
+      "sources": {
+        "xbrl": [
+          "ifrs-full:ProfitLoss",
+          "us-gaap:ProfitLoss"
+        ],
+        "yahoo": null
+      },
+      "nom_graphe": "resultat_net",
+      "devise_source": "comptable"
+    },
+    "roe": {
+      "libelle": "Rentabilité des fonds propres",
+      "nature": "ratio",
+      "periode": "duree",
+      "unite": "pourcentage",
+      "formule": "resultat_net / moyenne(fonds_propres_totaux)",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "returnOnEquity"
+      },
+      "variantes": {
+        "yahoo": {
+          "numerateur": "resultat_net sur 12 mois glissants",
+          "periode": "12_mois_glissants",
+          "denominateur": "fonds propres du dernier bilan",
+          "type_denominateur": "fin_de_periode",
+          "perimetre": "non publie",
+          "audite": false
+        },
+        "xbrl": {
+          "numerateur": "resultat_net de l'exercice",
+          "periode": "exercice",
+          "denominateur": "moyenne des fonds propres totaux (debut et fin d'exercice)",
+          "type_denominateur": "moyenne",
+          "perimetre": "minoritaires compris",
+          "audite": true
+        }
+      }
+    },
+    "bvps": {
+      "libelle": "Fonds propres par action",
+      "nature": "ratio",
+      "periode": "instant",
+      "unite": "devise_par_action",
+      "formule": "fonds_propres_totaux / nombre_actions",
+      "sources": {
+        "xbrl": [],
+        "yahoo": "bookValue"
+      },
+      "devise_source": "comptable"
+    }
+  }
+}

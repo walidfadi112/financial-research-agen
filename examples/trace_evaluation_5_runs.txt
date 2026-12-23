@@ -1,0 +1,81 @@
+PS>  python benchmark\evaluer_agent.py SAN.MC 5
+--- run 1/5 (SAN.MC) ---
+[tour 1] ACTION       lire_donnees_marche({})
+[tour 1] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 2] ACTION       calculer_residu({"g": 0.02, "rf": 0.03, "beta": 0.95, "erp": 0.055})
+[tour 2] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.95, "erp": 0.055, "cout_des_fonds_propres": 0.08224999999999999, "g": 0.02, "spread_exc...
+[tour 3] ACTION       controler_analyse({})
+[tour 3] OBSERVATION  REFUS : aucune analyse a jour : appelle enregistrer_analyse apres calculer_residu.
+[tour 4] ACTION       enregistrer_analyse({})
+[tour 4] OBSERVATION  {"valeur_par_action": 13.98, "ecart_pct": 36.12, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 5] RELANCE      il reste : ['controler_analyse'] (1/3)
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+    -> sous-évaluée (valeur 13.98, beta 0.95)
+--- run 2/5 (SAN.MC) ---
+[tour 1] ACTION       lire_donnees_marche({})
+[tour 1] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 2] ACTION       calculer_residu({"g": 0.02, "rf": 0.03, "beta": 0.95, "erp": 0.055})
+[tour 2] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.95, "erp": 0.055, "cout_des_fonds_propres": 0.08224999999999999, "g": 0.02, "spread_exc...
+[tour 3] ACTION       controler_analyse({})
+[tour 3] OBSERVATION  REFUS : aucune analyse a jour : appelle enregistrer_analyse apres calculer_residu.
+[tour 4] ACTION       enregistrer_analyse({})
+[tour 4] OBSERVATION  {"valeur_par_action": 13.98, "ecart_pct": 36.12, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 5] RELANCE      il reste : ['controler_analyse'] (1/3)
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+    -> sous-évaluée (valeur 13.98, beta 0.95)
+--- run 3/5 (SAN.MC) ---
+[tour 1] ACTION       lire_donnees_marche({})
+[tour 1] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 2] ACTION       calculer_residu({"rf": 0.03, "beta": 0.95, "erp": 0.055, "g": 0.02})
+[tour 2] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.95, "erp": 0.055, "cout_des_fonds_propres": 0.08224999999999999, "g": 0.02, "spread_exc...
+[tour 3] ACTION       controler_analyse({})
+[tour 3] OBSERVATION  REFUS : aucune analyse a jour : appelle enregistrer_analyse apres calculer_residu.
+[tour 4] ACTION       enregistrer_analyse({})
+[tour 4] OBSERVATION  {"valeur_par_action": 13.98, "ecart_pct": 36.12, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 5] RELANCE      il reste : ['controler_analyse'] (1/3)
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+    -> sous-évaluée (valeur 13.98, beta 0.95)
+--- run 4/5 (SAN.MC) ---
+[tour 1] ACTION       lire_donnees_marche({})
+[tour 1] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 2] ACTION       calculer_residu({"rf": 0.03, "beta": 0.95, "erp": 0.055, "g": 0.02})
+[tour 2] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.95, "erp": 0.055, "cout_des_fonds_propres": 0.08224999999999999, "g": 0.02, "spread_exc...
+[tour 3] ACTION       controler_analyse({})
+[tour 3] OBSERVATION  REFUS : aucune analyse a jour : appelle enregistrer_analyse apres calculer_residu.
+[tour 4] ACTION       enregistrer_analyse({})
+[tour 4] OBSERVATION  {"valeur_par_action": 13.98, "ecart_pct": 36.12, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 5] RELANCE      il reste : ['controler_analyse'] (1/3)
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+    -> sous-évaluée (valeur 13.98, beta 0.95)
+--- run 5/5 (SAN.MC) ---
+[tour 1] ACTION       lire_donnees_marche({})
+[tour 1] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 2] ACTION       calculer_residu({"rf": 0.03, "beta": 0.95, "erp": 0.055, "g": 0.02})
+[tour 2] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.95, "erp": 0.055, "cout_des_fonds_propres": 0.08224999999999999, "g": 0.02, "spread_exc...
+[tour 3] ACTION       controler_analyse({})
+[tour 3] OBSERVATION  REFUS : aucune analyse a jour : appelle enregistrer_analyse apres calculer_residu.
+[tour 4] ACTION       enregistrer_analyse({})
+[tour 4] OBSERVATION  {"valeur_par_action": 13.98, "ecart_pct": 36.12, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 5] RELANCE      il reste : ['controler_analyse'] (1/3)
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+    -> sous-évaluée (valeur 13.98, beta 0.95)
+
+VERDICT EVALUATION AGENT :
+   ticker : SAN.MC
+   runs : 5
+   completes : 5
+   taux_completion_pct : 100.0
+   verdicts : {'sous-évaluée': 5}
+   verdict_majoritaire : sous-évaluée
+   stabilite_verdict_pct : 100.0
+   valeur_min : 13.98
+   valeur_max : 13.98
+   valeur_moyenne : 13.98
+   beta_min : 0.95
+   beta_max : 0.95
+   -> detail : benchmark\eval_agent_SAN_MC.json

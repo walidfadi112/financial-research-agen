@@ -1,0 +1,34 @@
+{
+  "methode": "residual_income",
+  "bvps": 7.867,
+  "roe": 0.1306,
+  "rf": 0.03,
+  "beta": 0.9,
+  "erp": 0.05,
+  "cout_des_fonds_propres": 0.07500000000000001,
+  "g": 0.02,
+  "spread_excedent": 0.05559999999999998,
+  "pb_juste": 2.0109,
+  "valeur_par_action": 15.82,
+  "calcule_le": "2026-12-15T01:30:01",
+  "valeurs_propositions": [
+    15.82
+  ],
+  "valeur_min": 15.82,
+  "valeur_max": 15.82,
+  "n_propositions": 1,
+  "hypotheses_mediane": {
+    "rf": 0.03,
+    "beta": 0.9,
+    "erp": 0.05,
+    "g": 0.02
+  },
+  "ecart_pct": 54.04,
+  "verdict": "sous-évaluée",
+  "prix_marche": 10.27,
+  "releve_le": "2026-12-15T01:29:49",
+  "modele": "qwen2.5:7b",
+  "mode": "react",
+  "orchestrateur": true,
+  "empreinte": "3ea17426e0ee6d7b"
+}

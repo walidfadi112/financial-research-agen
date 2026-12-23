@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Données générées localement (relancer les scripts pour les produire)
+data/*.json
+!data/SAN_MC_xbrl.json
+data/*.db
+data/history/
+data/*_fiche.md
+scratchpad/
+.env

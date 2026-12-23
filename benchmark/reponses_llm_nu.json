@@ -1,0 +1,2228 @@
+[
+  {
+    "id": "Q0001",
+    "reponse_llm": 7022.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0002",
+    "reponse_llm": 6139.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0003",
+    "reponse_llm": 8523.6,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0004",
+    "reponse_llm": 8521.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0005",
+    "reponse_llm": 7417.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0006",
+    "reponse_llm": 8226.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0007",
+    "reponse_llm": 7969.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0008",
+    "reponse_llm": 7289.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0009",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0010",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0011",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0012",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0013",
+    "reponse_llm": 1216.1,
+    "unite_llm": "EUR_million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0014",
+    "reponse_llm": 212.19,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0015",
+    "reponse_llm": 1527.2,
+    "unite_llm": "EUR_million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0016",
+    "reponse_llm": 235.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0017",
+    "reponse_llm": 221.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0018",
+    "reponse_llm": 1927.2,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0019",
+    "reponse_llm": 235.15,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0020",
+    "reponse_llm": 2069.66,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0021",
+    "reponse_llm": 2119.2,
+    "unite_llm": "EUR_million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0022",
+    "reponse_llm": 331.55,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0023",
+    "reponse_llm": 308.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0024",
+    "reponse_llm": 2158.89,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0025",
+    "reponse_llm": 419.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0026",
+    "reponse_llm": 379.52,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0027",
+    "reponse_llm": 2072.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0028",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0029",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0030",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0031",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0032",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0033",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0034",
+    "reponse_llm": 2358.67,
+    "unite_llm": "EUR_milliards",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0035",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0036",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0037",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0038",
+    "reponse_llm": 3747.1,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0039",
+    "reponse_llm": 2595.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0040",
+    "reponse_llm": 2655.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0041",
+    "reponse_llm": 12569.3,
+    "unite_llm": "EUR_MILLIONS",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0042",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0043",
+    "reponse_llm": 1438.3,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0044",
+    "reponse_llm": 2235.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0045",
+    "reponse_llm": 4051.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0046",
+    "reponse_llm": 2416.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0047",
+    "reponse_llm": 5739.3,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0048",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0049",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0050",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0051",
+    "reponse_llm": 1858.9,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0052",
+    "reponse_llm": 1795.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0053",
+    "reponse_llm": 224.89,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0054",
+    "reponse_llm": 1367.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0055",
+    "reponse_llm": 1729.86,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0056",
+    "reponse_llm": 228.69,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0057",
+    "reponse_llm": 214.28,
+    "unite_llm": "million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0058",
+    "reponse_llm": 2157.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0059",
+    "reponse_llm": 288.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0060",
+    "reponse_llm": 2533.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0061",
+    "reponse_llm": 417.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0062",
+    "reponse_llm": 412.5,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0063",
+    "reponse_llm": 2167.2,
+    "unite_llm": "million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0064",
+    "reponse_llm": 3123.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0065",
+    "reponse_llm": 3138.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0066",
+    "reponse_llm": 512.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0067",
+    "reponse_llm": 4173.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0068",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0069",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0070",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0071",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0072",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0073",
+    "reponse_llm": 1516.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0074",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0075",
+    "reponse_llm": 1291.1,
+    "unite_llm": "EUR Millions",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0076",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0077",
+    "reponse_llm": 1148.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0078",
+    "reponse_llm": 2193.0,
+    "unite_llm": "EUR millions",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0079",
+    "reponse_llm": 1537.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0080",
+    "reponse_llm": 1227.0,
+    "unite_llm": "Millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0081",
+    "reponse_llm": 1342.4,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0082",
+    "reponse_llm": 3687.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0083",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0084",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0085",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0086",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0087",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0088",
+    "reponse_llm": 7949.2,
+    "unite_llm": "EUR million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0089",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0090",
+    "reponse_llm": 9278.4,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0091",
+    "reponse_llm": 7989.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0092",
+    "reponse_llm": 14426.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0093",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0094",
+    "reponse_llm": 24923.2,
+    "unite_llm": "EUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0095",
+    "reponse_llm": 15664.6,
+    "unite_llm": "EUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0096",
+    "reponse_llm": 14067.6,
+    "unite_llm": "EUR millions",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0097",
+    "reponse_llm": 13661.6,
+    "unite_llm": "EUR millions",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0098",
+    "reponse_llm": 15871.3,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0099",
+    "reponse_llm": 12981.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0100",
+    "reponse_llm": 18551.6,
+    "unite_llm": "EUR_MILLIONS",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0101",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0102",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0103",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0104",
+    "reponse_llm": 19.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0105",
+    "reponse_llm": 16.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0106",
+    "reponse_llm": 26.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0107",
+    "reponse_llm": 17.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0108",
+    "reponse_llm": 18.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0109",
+    "reponse_llm": 18.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0110",
+    "reponse_llm": 12.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0111",
+    "reponse_llm": 20.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0112",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0113",
+    "reponse_llm": 33.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0114",
+    "reponse_llm": 17.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0115",
+    "reponse_llm": 19.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0116",
+    "reponse_llm": 13.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0117",
+    "reponse_llm": 52.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0118",
+    "reponse_llm": 12.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0119",
+    "reponse_llm": 51.2,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0120",
+    "reponse_llm": 22.79,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0121",
+    "reponse_llm": 60.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0122",
+    "reponse_llm": 23.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0123",
+    "reponse_llm": 31.4,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0124",
+    "reponse_llm": 23.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0125",
+    "reponse_llm": 41.4,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0126",
+    "reponse_llm": 22.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0127",
+    "reponse_llm": 25.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0128",
+    "reponse_llm": 19.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0129",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0130",
+    "reponse_llm": 124.0,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0131",
+    "reponse_llm": 23.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0132",
+    "reponse_llm": 26.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0133",
+    "reponse_llm": 46.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0134",
+    "reponse_llm": 19.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0135",
+    "reponse_llm": 23.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0136",
+    "reponse_llm": 28.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0137",
+    "reponse_llm": 23.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0138",
+    "reponse_llm": 25.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0139",
+    "reponse_llm": 28.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0140",
+    "reponse_llm": 21.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0141",
+    "reponse_llm": 15.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0142",
+    "reponse_llm": 29.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0143",
+    "reponse_llm": 22.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0144",
+    "reponse_llm": 14.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0145",
+    "reponse_llm": 51.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0146",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0147",
+    "reponse_llm": 14.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0148",
+    "reponse_llm": 16.4,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0149",
+    "reponse_llm": 76.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0150",
+    "reponse_llm": 36.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0151",
+    "reponse_llm": 11.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0152",
+    "reponse_llm": 17.3,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0153",
+    "reponse_llm": 34.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0154",
+    "reponse_llm": 22.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0155",
+    "reponse_llm": 33.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0156",
+    "reponse_llm": 24.9,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0157",
+    "reponse_llm": 19.6,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0158",
+    "reponse_llm": 14.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0159",
+    "reponse_llm": 29.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0160",
+    "reponse_llm": 18.7,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0161",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0162",
+    "reponse_llm": 3869.0,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0163",
+    "reponse_llm": 2963.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0164",
+    "reponse_llm": 2112.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0165",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0166",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0167",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0168",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0169",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0170",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0171",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0172",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0173",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0174",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0175",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0176",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0177",
+    "reponse_llm": 3516.2,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0178",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0179",
+    "reponse_llm": 442.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0180",
+    "reponse_llm": 1768.2,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0181",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0182",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0183",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0184",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0185",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0186",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0187",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0188",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0189",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0190",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0191",
+    "reponse_llm": 1191.8,
+    "unite_llm": "million",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0192",
+    "reponse_llm": 0.27,
+    "unite_llm": "ratio",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0193",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0194",
+    "reponse_llm": 486.0,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0195",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0196",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0197",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0198",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0199",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0200",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0201",
+    "reponse_llm": 8529.65,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0202",
+    "reponse_llm": 4945.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0203",
+    "reponse_llm": 56528.0,
+    "unite_llm": "EUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0204",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0205",
+    "reponse_llm": 12251.6,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0206",
+    "reponse_llm": 17811.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0207",
+    "reponse_llm": 19549.2,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0208",
+    "reponse_llm": 22161.0,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0209",
+    "reponse_llm": 31468.0,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0210",
+    "reponse_llm": 14892.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0211",
+    "reponse_llm": 6939.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0212",
+    "reponse_llm": 19824.6,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0213",
+    "reponse_llm": 24281.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0214",
+    "reponse_llm": 12263.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0215",
+    "reponse_llm": 5438.59,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0216",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0217",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0218",
+    "reponse_llm": 11336.85,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0219",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0220",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0221",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0222",
+    "reponse_llm": 43.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0223",
+    "reponse_llm": 33.1,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0224",
+    "reponse_llm": -36.7,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0225",
+    "reponse_llm": -22.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0226",
+    "reponse_llm": -25.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0227",
+    "reponse_llm": -28.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0228",
+    "reponse_llm": -27.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0229",
+    "reponse_llm": -25.0,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0230",
+    "reponse_llm": -29.0,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0231",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0232",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0233",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0234",
+    "reponse_llm": 4439.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0235",
+    "reponse_llm": 4436.0,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0236",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0237",
+    "reponse_llm": 2342.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0238",
+    "reponse_llm": 3822.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0239",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0240",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0241",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0242",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0243",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0244",
+    "reponse_llm": 2521.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0245",
+    "reponse_llm": 2372.9,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0246",
+    "reponse_llm": 3339.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0247",
+    "reponse_llm": 4554.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0248",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0249",
+    "reponse_llm": 6712.4,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0250",
+    "reponse_llm": 15914.8,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0251",
+    "reponse_llm": 3528.56,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0252",
+    "reponse_llm": 3313.5,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0253",
+    "reponse_llm": 5797.49,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0254",
+    "reponse_llm": 2421.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0255",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0256",
+    "reponse_llm": 15987.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0257",
+    "reponse_llm": 3411.5,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0258",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0259",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0260",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0261",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0262",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0263",
+    "reponse_llm": 53910.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0264",
+    "reponse_llm": 46445.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0265",
+    "reponse_llm": 34527.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0266",
+    "reponse_llm": 25586.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0267",
+    "reponse_llm": 40027.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0268",
+    "reponse_llm": 129423.0,
+    "unite_llm": "M€",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0269",
+    "reponse_llm": 31148.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0270",
+    "reponse_llm": 48636.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0271",
+    "reponse_llm": 13889.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0272",
+    "reponse_llm": 42691.0,
+    "unite_llm": "Millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0273",
+    "reponse_llm": 12253.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0274",
+    "reponse_llm": 44048.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0275",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0276",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0277",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0278",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0279",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0280",
+    "reponse_llm": -28.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0281",
+    "reponse_llm": -24.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0282",
+    "reponse_llm": -11.8,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0283",
+    "reponse_llm": -23.5,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0284",
+    "reponse_llm": -27.8,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0285",
+    "reponse_llm": -27.5,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0286",
+    "reponse_llm": -27.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0287",
+    "reponse_llm": -27.5,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0288",
+    "reponse_llm": -27.6,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0289",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0290",
+    "reponse_llm": 7857.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0291",
+    "reponse_llm": 1472.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0292",
+    "reponse_llm": 8554.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0293",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0294",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0295",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0296",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0297",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0298",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0299",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0300",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0301",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0302",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0303",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0304",
+    "reponse_llm": 1331.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0305",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0306",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0307",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0308",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0309",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0310",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0311",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0312",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0313",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0314",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0315",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0316",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0317",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0318",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0319",
+    "reponse_llm": 2627.29,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0320",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0321",
+    "reponse_llm": 2822.21,
+    "unite_llm": "M€",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0322",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0323",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0324",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0325",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0326",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0327",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0328",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0329",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0330",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0331",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0332",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0333",
+    "reponse_llm": 16282.0,
+    "unite_llm": "EUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0334",
+    "reponse_llm": 4481.85,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0335",
+    "reponse_llm": 3626.32,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0336",
+    "reponse_llm": 3037.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0337",
+    "reponse_llm": 4136.67,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0338",
+    "reponse_llm": 5963.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0339",
+    "reponse_llm": 4411.2,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0340",
+    "reponse_llm": 4612.65,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0341",
+    "reponse_llm": 16371.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0342",
+    "reponse_llm": 6246.25,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0343",
+    "reponse_llm": 4333.65,
+    "unite_llm": "Millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0344",
+    "reponse_llm": 5345.45,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0345",
+    "reponse_llm": 1861.1,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0346",
+    "reponse_llm": 3561440.0,
+    "unite_llm": "euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0347",
+    "reponse_llm": 4441.3,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0348",
+    "reponse_llm": 6039.11,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0349",
+    "reponse_llm": 6816.48,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0350",
+    "reponse_llm": 3166.57,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0351",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0352",
+    "reponse_llm": 15648.0,
+    "unite_llm": "millions d'euros",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0353",
+    "reponse_llm": 3916.89,
+    "unite_llm": "MEUR",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0354",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0355",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0356",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0357",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0358",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0359",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0360",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0361",
+    "reponse_llm": -11.4,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0362",
+    "reponse_llm": 15.8,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0363",
+    "reponse_llm": -28.0,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0364",
+    "reponse_llm": -39.2,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0365",
+    "reponse_llm": -22.5,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0366",
+    "reponse_llm": -59.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0367",
+    "reponse_llm": -28.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0368",
+    "reponse_llm": -27.3,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0369",
+    "reponse_llm": -26.6,
+    "unite_llm": "%",
+    "parse_ok": true
+  },
+  {
+    "id": "Q0370",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  },
+  {
+    "id": "Q0371",
+    "reponse_llm": null,
+    "unite_llm": null,
+    "parse_ok": true
+  }
+]

@@ -1,0 +1,17 @@
+PS> python scripts\agent.py SAN.MC
+[tour 1] ACTION       collecter_donnees({})
+OK Banco Santander, S.A. : 3 marche + 7 fondamentaux -> data\SAN_MC.json
+[tour 1] OBSERVATION  {"releve_le": "2026-12-15T01:29:49"}
+[tour 2] ACTION       lire_donnees_marche({})
+[tour 2] OBSERVATION  {"roe": 0.1306, "bvps": 7.867, "prix": 10.27}
+[tour 3] ACTION       consulter_graphe({})
+[tour 3] OBSERVATION  {"metriques_absentes": ["resultat_operationnel", "flux_operationnels"]}
+[tour 4] ACTION       calculer_residu({"g": 0.02, "rf": 0.03, "beta": 0.9, "erp": 0.05})
+[tour 4] OBSERVATION  {"methode": "residual_income", "bvps": 7.867, "roe": 0.1306, "rf": 0.03, "beta": 0.9, "erp": 0.05, "cout_des_fonds_propres": 0.07500000000000001, "g": 0.02, "spread_exced...
+[tour 5] ACTION       enregistrer_analyse({})
+[tour 5] OBSERVATION  {"valeur_par_action": 15.82, "ecart_pct": 54.04, "verdict": "sous-\u00e9valu\u00e9e"}
+[tour 6] ACTION       controler_analyse({})
+[tour 6] OBSERVATION  {"verdict": "VALIDE", "controles": 7, "ecarts": 0, "details_des_ecarts": [], "erreur": null}
+[tour 7] ACTION       rediger_note({})
+NOTE ECRITE (rédigé par qwen2.5:7b, chiffres insérés par le code) : data\SAN_MC_fiche.md
+[tour 7] OBSERVATION  {"note": "ecrite et verifiee par le code"}

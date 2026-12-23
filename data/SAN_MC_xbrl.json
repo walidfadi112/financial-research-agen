@@ -1,0 +1,2130 @@
+{
+  "ticker": "SAN.MC",
+  "cik": "0000891478",
+  "metriques_absentes": [
+    "resultat_operationnel",
+    "flux_operationnels"
+  ],
+  "chiffres": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur": 71896000000,
+      "unite": "EUR",
+      "periode": "FY2015",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Revenue/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:48"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur": 74159000000,
+      "unite": "EUR",
+      "periode": "FY2016",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Revenue/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:48"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur": 74182000000,
+      "unite": "EUR",
+      "periode": "FY2017",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Revenue/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:48"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1340260000000,
+      "unite": "EUR",
+      "periode": "au 2015-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1339125000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1339125000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1339125000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1444305000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1444305000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1444305000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1444305000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1444305000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1443069000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1443069000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1443069000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1443069000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1433833000000,
+      "unite": "EUR",
+      "periode": "au 2018-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1459271000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1512096000000,
+      "unite": "EUR",
+      "periode": "au 2019-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1522695000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1572881000000,
+      "unite": "EUR",
+      "periode": "au 2020-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1508250000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1568636000000,
+      "unite": "EUR",
+      "periode": "au 2021-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1595835000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1595835000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1595835000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1595835000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1595835000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1722840000000,
+      "unite": "EUR",
+      "periode": "au 2022-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1734659000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1734659000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1734659000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1734659000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1780493000000,
+      "unite": "EUR",
+      "periode": "au 2023-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1797062000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1797062000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1797062000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1797062000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1797062000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1786261000000,
+      "unite": "EUR",
+      "periode": "au 2024-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1837081000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1837081000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1837081000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1837081000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1815888000000,
+      "unite": "EUR",
+      "periode": "au 2025-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1867515000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "total_actif",
+      "valeur": 1867515000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Assets/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:55"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 89714000000,
+      "unite": "EUR",
+      "periode": "au 2014-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 98753000000,
+      "unite": "EUR",
+      "periode": "au 2015-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 98753000000,
+      "unite": "EUR",
+      "periode": "au 2015-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 98753000000,
+      "unite": "EUR",
+      "periode": "au 2015-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102699000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102699000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102699000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102699000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102699000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 100955000000,
+      "unite": "EUR",
+      "periode": "au 2017-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106833000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105493000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105493000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105493000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105362000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105362000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 105362000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104445000000,
+      "unite": "EUR",
+      "periode": "au 2018-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104445000000,
+      "unite": "EUR",
+      "periode": "au 2018-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107361000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2019-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2019-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2019-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 106970000000,
+      "unite": "EUR",
+      "periode": "au 2019-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 109985000000,
+      "unite": "EUR",
+      "periode": "au 2019-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 109985000000,
+      "unite": "EUR",
+      "periode": "au 2019-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2020-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2020-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 110659000000,
+      "unite": "EUR",
+      "periode": "au 2020-01-01",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91859000000,
+      "unite": "EUR",
+      "periode": "au 2020-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91859000000,
+      "unite": "EUR",
+      "periode": "au 2020-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 91322000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 95745000000,
+      "unite": "EUR",
+      "periode": "au 2021-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 95745000000,
+      "unite": "EUR",
+      "periode": "au 2021-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97053000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97462000000,
+      "unite": "EUR",
+      "periode": "au 2022-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97462000000,
+      "unite": "EUR",
+      "periode": "au 2022-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 97585000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102044000000,
+      "unite": "EUR",
+      "periode": "au 2023-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 102044000000,
+      "unite": "EUR",
+      "periode": "au 2023-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 104241000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 103648000000,
+      "unite": "EUR",
+      "periode": "au 2024-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 103648000000,
+      "unite": "EUR",
+      "periode": "au 2024-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107327000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107327000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107327000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 107327000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 108985000000,
+      "unite": "EUR",
+      "periode": "au 2025-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 112748000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres",
+      "valeur": 112748000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:Equity/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 105978000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 116265000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 116265000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 116265000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 116265000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 118613000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 118613000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 118613000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "fonds_propres_part_groupe",
+      "valeur": 122103000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:EquityAttributableToOwnersOfParent/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:56"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10713000000,
+      "unite": "EUR",
+      "periode": "au 2015-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 11761000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 11761000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 11761000000,
+      "unite": "EUR",
+      "periode": "au 2016-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12344000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12344000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12344000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12344000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12344000000,
+      "unite": "EUR",
+      "periode": "au 2017-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12236000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12236000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 12236000000,
+      "unite": "EUR",
+      "periode": "au 2018-01-02",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10395000000,
+      "unite": "EUR",
+      "periode": "au 2018-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-18-007588/depose-le-2018-09-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10889000000,
+      "unite": "EUR",
+      "periode": "au 2018-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 11356000000,
+      "unite": "EUR",
+      "periode": "au 2019-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0001558370-19-006799/depose-le-2019-08-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10588000000,
+      "unite": "EUR",
+      "periode": "au 2019-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9597000000,
+      "unite": "EUR",
+      "periode": "au 2020-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-20-000056/depose-le-2020-07-31",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9846000000,
+      "unite": "EUR",
+      "periode": "au 2020-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10374000000,
+      "unite": "EUR",
+      "periode": "au 2021-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-21-000100/depose-le-2021-07-30",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10123000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10123000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10123000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10123000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 10123000000,
+      "unite": "EUR",
+      "periode": "au 2021-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 7951000000,
+      "unite": "EUR",
+      "periode": "au 2022-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-22-000099/depose-le-2022-07-29",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8481000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8481000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8481000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8481000000,
+      "unite": "EUR",
+      "periode": "au 2022-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8575000000,
+      "unite": "EUR",
+      "periode": "au 2023-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-23-000109/depose-le-2023-07-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8818000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8818000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8818000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8818000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8818000000,
+      "unite": "EUR",
+      "periode": "au 2023-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 7775000000,
+      "unite": "EUR",
+      "periode": "au 2024-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-24-000092/depose-le-2024-07-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8726000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8726000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8726000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8726000000,
+      "unite": "EUR",
+      "periode": "au 2024-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 8484000000,
+      "unite": "EUR",
+      "periode": "au 2025-06-30",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-25-000113/depose-le-2025-07-31",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9578000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "interets_minoritaires",
+      "valeur": 9578000000,
+      "unite": "EUR",
+      "periode": "au 2025-12-31",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:NoncontrollingInterests/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 7334000000,
+      "unite": "EUR",
+      "periode": "FY2015",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 7486000000,
+      "unite": "EUR",
+      "periode": "FY2016",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 7486000000,
+      "unite": "EUR",
+      "periode": "FY2016",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 7486000000,
+      "unite": "EUR",
+      "periode": "FY2016",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8207000000,
+      "unite": "EUR",
+      "periode": "FY2017",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-18-002470/depose-le-2018-03-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8207000000,
+      "unite": "EUR",
+      "periode": "FY2017",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8207000000,
+      "unite": "EUR",
+      "periode": "FY2017",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8207000000,
+      "unite": "EUR",
+      "periode": "FY2017",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9315000000,
+      "unite": "EUR",
+      "periode": "FY2018",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0001558370-19-002417/depose-le-2019-03-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9315000000,
+      "unite": "EUR",
+      "periode": "FY2018",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0001558370-19-006024/depose-le-2019-07-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9315000000,
+      "unite": "EUR",
+      "periode": "FY2018",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9315000000,
+      "unite": "EUR",
+      "periode": "FY2018",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9315000000,
+      "unite": "EUR",
+      "periode": "FY2018",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8116000000,
+      "unite": "EUR",
+      "periode": "FY2019",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-20-000017/depose-le-2020-03-06",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8116000000,
+      "unite": "EUR",
+      "periode": "FY2019",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8116000000,
+      "unite": "EUR",
+      "periode": "FY2019",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8116000000,
+      "unite": "EUR",
+      "periode": "FY2019",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 8116000000,
+      "unite": "EUR",
+      "periode": "FY2019",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": -7708000000,
+      "unite": "EUR",
+      "periode": "FY2020",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-21-000041/depose-le-2021-02-26",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": -7708000000,
+      "unite": "EUR",
+      "periode": "FY2020",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-21-000050/depose-le-2021-04-14",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": -7708000000,
+      "unite": "EUR",
+      "periode": "FY2020",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": -7708000000,
+      "unite": "EUR",
+      "periode": "FY2020",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": -7708000000,
+      "unite": "EUR",
+      "periode": "FY2020",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9653000000,
+      "unite": "EUR",
+      "periode": "FY2021",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-22-000044/depose-le-2022-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9653000000,
+      "unite": "EUR",
+      "periode": "FY2021",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-22-000055/depose-le-2022-04-08",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9653000000,
+      "unite": "EUR",
+      "periode": "FY2021",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 9653000000,
+      "unite": "EUR",
+      "periode": "FY2021",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 10764000000,
+      "unite": "EUR",
+      "periode": "FY2022",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-23-000047/depose-le-2023-03-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 10764000000,
+      "unite": "EUR",
+      "periode": "FY2022",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 10764000000,
+      "unite": "EUR",
+      "periode": "FY2022",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 12183000000,
+      "unite": "EUR",
+      "periode": "FY2023",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-24-000038/depose-le-2024-02-21",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 12183000000,
+      "unite": "EUR",
+      "periode": "FY2023",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 12183000000,
+      "unite": "EUR",
+      "periode": "FY2023",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 12183000000,
+      "unite": "EUR",
+      "periode": "FY2023",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 13744000000,
+      "unite": "EUR",
+      "periode": "FY2024",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-25-000054/depose-le-2025-02-28",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 13744000000,
+      "unite": "EUR",
+      "periode": "FY2024",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 13744000000,
+      "unite": "EUR",
+      "periode": "FY2024",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 15500000000,
+      "unite": "EUR",
+      "periode": "FY2025",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/20-F/0000891478-26-000030/depose-le-2026-02-27",
+      "collecte_le": "2026-12-14T00:12:57"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur": 15500000000,
+      "unite": "EUR",
+      "periode": "FY2025",
+      "source": "SEC-EDGAR:SAN.MC/ifrs-full:ProfitLoss/6-K/0000891478-26-000037/depose-le-2026-04-01",
+      "collecte_le": "2026-12-14T00:12:57"
+    }
+  ]
+}

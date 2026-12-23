@@ -1,0 +1,2984 @@
+{
+  "systeme": "data + moteur (pas de LLM)",
+  "questions": 371,
+  "justes": 371,
+  "exactitude_pct": 100.0,
+  "lecture": {
+    "justes": 281,
+    "total": 281
+  },
+  "evolution": {
+    "justes": 90,
+    "total": 90
+  },
+  "detail": [
+    {
+      "id": "Q0001",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 6875100000,
+      "donnee": 6875100000,
+      "juste": true
+    },
+    {
+      "id": "Q0002",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 8962700000,
+      "donnee": 8962700000,
+      "juste": true
+    },
+    {
+      "id": "Q0003",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 10944000000,
+      "donnee": 10944000000,
+      "juste": true
+    },
+    {
+      "id": "Q0004",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 11820000000,
+      "donnee": 11820000000,
+      "juste": true
+    },
+    {
+      "id": "Q0005",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 13978500000,
+      "donnee": 13978500000,
+      "juste": true
+    },
+    {
+      "id": "Q0006",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 18611000000,
+      "donnee": 18611000000,
+      "juste": true
+    },
+    {
+      "id": "Q0007",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 21173400000,
+      "donnee": 21173400000,
+      "juste": true
+    },
+    {
+      "id": "Q0008",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 27558500000,
+      "donnee": 27558500000,
+      "juste": true
+    },
+    {
+      "id": "Q0009",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 28262900000,
+      "donnee": 28262900000,
+      "juste": true
+    },
+    {
+      "id": "Q0010",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 32667300000,
+      "donnee": 32667300000,
+      "juste": true
+    },
+    {
+      "id": "Q0011",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 671001000,
+      "donnee": 671001000,
+      "juste": true
+    },
+    {
+      "id": "Q0012",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 322370000,
+      "donnee": 322370000,
+      "juste": true
+    },
+    {
+      "id": "Q0013",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": -150925000,
+      "donnee": -150925000,
+      "juste": true
+    },
+    {
+      "id": "Q0014",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1021820000,
+      "donnee": 1021820000,
+      "juste": true
+    },
+    {
+      "id": "Q0015",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1466960000,
+      "donnee": 1466960000,
+      "juste": true
+    },
+    {
+      "id": "Q0016",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1146316000,
+      "donnee": 1146316000,
+      "juste": true
+    },
+    {
+      "id": "Q0017",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1015490000,
+      "donnee": 1015490000,
+      "juste": true
+    },
+    {
+      "id": "Q0018",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1196640000,
+      "donnee": 1196640000,
+      "juste": true
+    },
+    {
+      "id": "Q0019",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1387200000,
+      "donnee": 1387200000,
+      "juste": true
+    },
+    {
+      "id": "Q0020",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1557800000,
+      "donnee": 1557800000,
+      "juste": true
+    },
+    {
+      "id": "Q0021",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2066700000,
+      "donnee": 2066700000,
+      "juste": true
+    },
+    {
+      "id": "Q0022",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2591600000,
+      "donnee": 2591600000,
+      "juste": true
+    },
+    {
+      "id": "Q0023",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2592300000,
+      "donnee": 2592300000,
+      "juste": true
+    },
+    {
+      "id": "Q0024",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3553700000,
+      "donnee": 3553700000,
+      "juste": true
+    },
+    {
+      "id": "Q0025",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 5883200000,
+      "donnee": 5883200000,
+      "juste": true
+    },
+    {
+      "id": "Q0026",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 5624200000,
+      "donnee": 5624200000,
+      "juste": true
+    },
+    {
+      "id": "Q0027",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 7839000000,
+      "donnee": 7839000000,
+      "juste": true
+    },
+    {
+      "id": "Q0028",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 7571600000,
+      "donnee": 7571600000,
+      "juste": true
+    },
+    {
+      "id": "Q0029",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 9609400000,
+      "donnee": 9609400000,
+      "juste": true
+    },
+    {
+      "id": "Q0030",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2148003000,
+      "donnee": 2148003000,
+      "juste": true
+    },
+    {
+      "id": "Q0031",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1891004000,
+      "donnee": 1891004000,
+      "juste": true
+    },
+    {
+      "id": "Q0032",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1988769000,
+      "donnee": 1988769000,
+      "juste": true
+    },
+    {
+      "id": "Q0033",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1774768000,
+      "donnee": 1774768000,
+      "juste": true
+    },
+    {
+      "id": "Q0034",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2773908000,
+      "donnee": 2773908000,
+      "juste": true
+    },
+    {
+      "id": "Q0035",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3444154000,
+      "donnee": 3444154000,
+      "juste": true
+    },
+    {
+      "id": "Q0036",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 4066893000,
+      "donnee": 4066893000,
+      "juste": true
+    },
+    {
+      "id": "Q0037",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 6922427000,
+      "donnee": 6922427000,
+      "juste": true
+    },
+    {
+      "id": "Q0038",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 7512500000,
+      "donnee": 7512500000,
+      "juste": true
+    },
+    {
+      "id": "Q0039",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 8454900000,
+      "donnee": 8454900000,
+      "juste": true
+    },
+    {
+      "id": "Q0040",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 9972400000,
+      "donnee": 9972400000,
+      "juste": true
+    },
+    {
+      "id": "Q0041",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 10691100000,
+      "donnee": 10691100000,
+      "juste": true
+    },
+    {
+      "id": "Q0042",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 10691100000,
+      "donnee": 10691100000,
+      "juste": true
+    },
+    {
+      "id": "Q0043",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 11641000000,
+      "donnee": 11641000000,
+      "juste": true
+    },
+    {
+      "id": "Q0044",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 12592200000,
+      "donnee": 12592200000,
+      "juste": true
+    },
+    {
+      "id": "Q0045",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 13865400000,
+      "donnee": 13865400000,
+      "juste": true
+    },
+    {
+      "id": "Q0046",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 10140600000,
+      "donnee": 10140600000,
+      "juste": true
+    },
+    {
+      "id": "Q0047",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 8810800000,
+      "donnee": 8810800000,
+      "juste": true
+    },
+    {
+      "id": "Q0048",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 13452400000,
+      "donnee": 13452400000,
+      "juste": true
+    },
+    {
+      "id": "Q0049",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 18476800000,
+      "donnee": 18476800000,
+      "juste": true
+    },
+    {
+      "id": "Q0050",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 19612200000,
+      "donnee": 19612200000,
+      "juste": true
+    },
+    {
+      "id": "Q0051",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 814702000,
+      "donnee": 814702000,
+      "juste": true
+    },
+    {
+      "id": "Q0052",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 289214000,
+      "donnee": 289214000,
+      "juste": true
+    },
+    {
+      "id": "Q0053",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": -163125000,
+      "donnee": -163125000,
+      "juste": true
+    },
+    {
+      "id": "Q0054",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1250699000,
+      "donnee": 1250699000,
+      "juste": true
+    },
+    {
+      "id": "Q0055",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1641216000,
+      "donnee": 1641216000,
+      "juste": true
+    },
+    {
+      "id": "Q0056",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1156774000,
+      "donnee": 1156774000,
+      "juste": true
+    },
+    {
+      "id": "Q0057",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1047948000,
+      "donnee": 1047948000,
+      "juste": true
+    },
+    {
+      "id": "Q0058",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1282235000,
+      "donnee": 1282235000,
+      "juste": true
+    },
+    {
+      "id": "Q0059",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1565100000,
+      "donnee": 1565100000,
+      "juste": true
+    },
+    {
+      "id": "Q0060",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1758500000,
+      "donnee": 1758500000,
+      "juste": true
+    },
+    {
+      "id": "Q0061",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2439700000,
+      "donnee": 2439700000,
+      "juste": true
+    },
+    {
+      "id": "Q0062",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2965300000,
+      "donnee": 2965300000,
+      "juste": true
+    },
+    {
+      "id": "Q0063",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2790800000,
+      "donnee": 2790800000,
+      "juste": true
+    },
+    {
+      "id": "Q0064",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 4051500000,
+      "donnee": 4051500000,
+      "juste": true
+    },
+    {
+      "id": "Q0065",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 6750100000,
+      "donnee": 6750100000,
+      "juste": true
+    },
+    {
+      "id": "Q0066",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 6500700000,
+      "donnee": 6500700000,
+      "juste": true
+    },
+    {
+      "id": "Q0067",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 9042300000,
+      "donnee": 9042300000,
+      "juste": true
+    },
+    {
+      "id": "Q0068",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 9022600000,
+      "donnee": 9022600000,
+      "juste": true
+    },
+    {
+      "id": "Q0069",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 11301400000,
+      "donnee": 11301400000,
+      "juste": true
+    },
+    {
+      "id": "Q0070",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 701011000,
+      "donnee": 701011000,
+      "juste": true
+    },
+    {
+      "id": "Q0071",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 282979000,
+      "donnee": 282979000,
+      "juste": true
+    },
+    {
+      "id": "Q0072",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 99194000,
+      "donnee": 99194000,
+      "juste": true
+    },
+    {
+      "id": "Q0073",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 940048000,
+      "donnee": 940048000,
+      "juste": true
+    },
+    {
+      "id": "Q0074",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 2070440000,
+      "donnee": 2070440000,
+      "juste": true
+    },
+    {
+      "id": "Q0075",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 703478000,
+      "donnee": 703478000,
+      "juste": true
+    },
+    {
+      "id": "Q0076",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1054173000,
+      "donnee": 1054173000,
+      "juste": true
+    },
+    {
+      "id": "Q0077",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 1818300000,
+      "donnee": 1818300000,
+      "juste": true
+    },
+    {
+      "id": "Q0078",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3072700000,
+      "donnee": 3072700000,
+      "juste": true
+    },
+    {
+      "id": "Q0079",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3276400000,
+      "donnee": 3276400000,
+      "juste": true
+    },
+    {
+      "id": "Q0080",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 4627600000,
+      "donnee": 4627600000,
+      "juste": true
+    },
+    {
+      "id": "Q0081",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 10845800000,
+      "donnee": 10845800000,
+      "juste": true
+    },
+    {
+      "id": "Q0082",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 8486800000,
+      "donnee": 8486800000,
+      "juste": true
+    },
+    {
+      "id": "Q0083",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 5443400000,
+      "donnee": 5443400000,
+      "juste": true
+    },
+    {
+      "id": "Q0084",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 11166200000,
+      "donnee": 11166200000,
+      "juste": true
+    },
+    {
+      "id": "Q0085",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 12658500000,
+      "donnee": 12658500000,
+      "juste": true
+    },
+    {
+      "id": "Q0086",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3939394000,
+      "donnee": 3939394000,
+      "juste": true
+    },
+    {
+      "id": "Q0087",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 3764151000,
+      "donnee": 3764151000,
+      "juste": true
+    },
+    {
+      "id": "Q0088",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 6180358000,
+      "donnee": 6180358000,
+      "juste": true
+    },
+    {
+      "id": "Q0089",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 7260815000,
+      "donnee": 7260815000,
+      "juste": true
+    },
+    {
+      "id": "Q0090",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 7410478000,
+      "donnee": 7410478000,
+      "juste": true
+    },
+    {
+      "id": "Q0091",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 11513730000,
+      "donnee": 11513730000,
+      "juste": true
+    },
+    {
+      "id": "Q0092",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 12203945000,
+      "donnee": 12203945000,
+      "juste": true
+    },
+    {
+      "id": "Q0093",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 13295031000,
+      "donnee": 13295031000,
+      "juste": true
+    },
+    {
+      "id": "Q0094",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 17205900000,
+      "donnee": 17205900000,
+      "juste": true
+    },
+    {
+      "id": "Q0095",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 18188900000,
+      "donnee": 18188900000,
+      "juste": true
+    },
+    {
+      "id": "Q0096",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 20136900000,
+      "donnee": 20136900000,
+      "juste": true
+    },
+    {
+      "id": "Q0097",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 22629600000,
+      "donnee": 22629600000,
+      "juste": true
+    },
+    {
+      "id": "Q0098",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 27267400000,
+      "donnee": 27267400000,
+      "juste": true
+    },
+    {
+      "id": "Q0099",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 30231000000,
+      "donnee": 30231000000,
+      "juste": true
+    },
+    {
+      "id": "Q0100",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 36300400000,
+      "donnee": 36300400000,
+      "juste": true
+    },
+    {
+      "id": "Q0101",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 39957500000,
+      "donnee": 39957500000,
+      "juste": true
+    },
+    {
+      "id": "Q0102",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 48589600000,
+      "donnee": 48589600000,
+      "juste": true
+    },
+    {
+      "id": "Q0103",
+      "entreprise": "ASML.AS",
+      "type": "lecture",
+      "attendue": 50566600000,
+      "donnee": 50566600000,
+      "juste": true
+    },
+    {
+      "id": "Q0104",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 30.36,
+      "donnee": 30.36,
+      "juste": true
+    },
+    {
+      "id": "Q0105",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 22.11,
+      "donnee": 22.11,
+      "juste": true
+    },
+    {
+      "id": "Q0106",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 8.0,
+      "donnee": 8.0,
+      "juste": true
+    },
+    {
+      "id": "Q0107",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 18.26,
+      "donnee": 18.26,
+      "juste": true
+    },
+    {
+      "id": "Q0108",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 33.14,
+      "donnee": 33.14,
+      "juste": true
+    },
+    {
+      "id": "Q0109",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 13.77,
+      "donnee": 13.77,
+      "juste": true
+    },
+    {
+      "id": "Q0110",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 30.16,
+      "donnee": 30.16,
+      "juste": true
+    },
+    {
+      "id": "Q0111",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 2.56,
+      "donnee": 2.56,
+      "juste": true
+    },
+    {
+      "id": "Q0112",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 15.58,
+      "donnee": 15.58,
+      "juste": true
+    },
+    {
+      "id": "Q0113",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -51.96,
+      "donnee": -51.96,
+      "juste": true
+    },
+    {
+      "id": "Q0114",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -146.82,
+      "donnee": -146.82,
+      "juste": true
+    },
+    {
+      "id": "Q0115",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 43.56,
+      "donnee": 43.56,
+      "juste": true
+    },
+    {
+      "id": "Q0116",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -21.86,
+      "donnee": -21.86,
+      "juste": true
+    },
+    {
+      "id": "Q0117",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -11.41,
+      "donnee": -11.41,
+      "juste": true
+    },
+    {
+      "id": "Q0118",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 17.84,
+      "donnee": 17.84,
+      "juste": true
+    },
+    {
+      "id": "Q0119",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 15.92,
+      "donnee": 15.92,
+      "juste": true
+    },
+    {
+      "id": "Q0120",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 12.3,
+      "donnee": 12.3,
+      "juste": true
+    },
+    {
+      "id": "Q0121",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 32.67,
+      "donnee": 32.67,
+      "juste": true
+    },
+    {
+      "id": "Q0122",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 25.4,
+      "donnee": 25.4,
+      "juste": true
+    },
+    {
+      "id": "Q0123",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 0.03,
+      "donnee": 0.03,
+      "juste": true
+    },
+    {
+      "id": "Q0124",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 37.09,
+      "donnee": 37.09,
+      "juste": true
+    },
+    {
+      "id": "Q0125",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 65.55,
+      "donnee": 65.55,
+      "juste": true
+    },
+    {
+      "id": "Q0126",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -4.4,
+      "donnee": -4.4,
+      "juste": true
+    },
+    {
+      "id": "Q0127",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 39.38,
+      "donnee": 39.38,
+      "juste": true
+    },
+    {
+      "id": "Q0128",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -3.41,
+      "donnee": -3.41,
+      "juste": true
+    },
+    {
+      "id": "Q0129",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 26.91,
+      "donnee": 26.91,
+      "juste": true
+    },
+    {
+      "id": "Q0130",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -64.5,
+      "donnee": -64.5,
+      "juste": true
+    },
+    {
+      "id": "Q0131",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -156.4,
+      "donnee": -156.4,
+      "juste": true
+    },
+    {
+      "id": "Q0132",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 31.22,
+      "donnee": 31.22,
+      "juste": true
+    },
+    {
+      "id": "Q0133",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -29.52,
+      "donnee": -29.52,
+      "juste": true
+    },
+    {
+      "id": "Q0134",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -9.41,
+      "donnee": -9.41,
+      "juste": true
+    },
+    {
+      "id": "Q0135",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 22.36,
+      "donnee": 22.36,
+      "juste": true
+    },
+    {
+      "id": "Q0136",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 22.06,
+      "donnee": 22.06,
+      "juste": true
+    },
+    {
+      "id": "Q0137",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 12.36,
+      "donnee": 12.36,
+      "juste": true
+    },
+    {
+      "id": "Q0138",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 38.74,
+      "donnee": 38.74,
+      "juste": true
+    },
+    {
+      "id": "Q0139",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 21.54,
+      "donnee": 21.54,
+      "juste": true
+    },
+    {
+      "id": "Q0140",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -5.88,
+      "donnee": -5.88,
+      "juste": true
+    },
+    {
+      "id": "Q0141",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 45.17,
+      "donnee": 45.17,
+      "juste": true
+    },
+    {
+      "id": "Q0142",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 66.61,
+      "donnee": 66.61,
+      "juste": true
+    },
+    {
+      "id": "Q0143",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -3.69,
+      "donnee": -3.69,
+      "juste": true
+    },
+    {
+      "id": "Q0144",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 39.1,
+      "donnee": 39.1,
+      "juste": true
+    },
+    {
+      "id": "Q0145",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -0.22,
+      "donnee": -0.22,
+      "juste": true
+    },
+    {
+      "id": "Q0146",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 25.26,
+      "donnee": 25.26,
+      "juste": true
+    },
+    {
+      "id": "Q0147",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -59.63,
+      "donnee": -59.63,
+      "juste": true
+    },
+    {
+      "id": "Q0148",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -64.95,
+      "donnee": -64.95,
+      "juste": true
+    },
+    {
+      "id": "Q0149",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 847.69,
+      "donnee": 847.69,
+      "juste": true
+    },
+    {
+      "id": "Q0150",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 120.25,
+      "donnee": 120.25,
+      "juste": true
+    },
+    {
+      "id": "Q0151",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -66.02,
+      "donnee": -66.02,
+      "juste": true
+    },
+    {
+      "id": "Q0152",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 49.85,
+      "donnee": 49.85,
+      "juste": true
+    },
+    {
+      "id": "Q0153",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 72.49,
+      "donnee": 72.49,
+      "juste": true
+    },
+    {
+      "id": "Q0154",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 68.99,
+      "donnee": 68.99,
+      "juste": true
+    },
+    {
+      "id": "Q0155",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 6.63,
+      "donnee": 6.63,
+      "juste": true
+    },
+    {
+      "id": "Q0156",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 41.24,
+      "donnee": 41.24,
+      "juste": true
+    },
+    {
+      "id": "Q0157",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 134.37,
+      "donnee": 134.37,
+      "juste": true
+    },
+    {
+      "id": "Q0158",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -21.75,
+      "donnee": -21.75,
+      "juste": true
+    },
+    {
+      "id": "Q0159",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": -35.86,
+      "donnee": -35.86,
+      "juste": true
+    },
+    {
+      "id": "Q0160",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 105.13,
+      "donnee": 105.13,
+      "juste": true
+    },
+    {
+      "id": "Q0161",
+      "entreprise": "ASML.AS",
+      "type": "evolution",
+      "attendue": 13.36,
+      "donnee": 13.36,
+      "juste": true
+    },
+    {
+      "id": "Q0162",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 71896000000,
+      "donnee": 71896000000,
+      "juste": true
+    },
+    {
+      "id": "Q0163",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 74159000000,
+      "donnee": 74159000000,
+      "juste": true
+    },
+    {
+      "id": "Q0164",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 74182000000,
+      "donnee": 74182000000,
+      "juste": true
+    },
+    {
+      "id": "Q0165",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 7334000000,
+      "donnee": 7334000000,
+      "juste": true
+    },
+    {
+      "id": "Q0166",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 7486000000,
+      "donnee": 7486000000,
+      "juste": true
+    },
+    {
+      "id": "Q0167",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 8207000000,
+      "donnee": 8207000000,
+      "juste": true
+    },
+    {
+      "id": "Q0168",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 9315000000,
+      "donnee": 9315000000,
+      "juste": true
+    },
+    {
+      "id": "Q0169",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 8116000000,
+      "donnee": 8116000000,
+      "juste": true
+    },
+    {
+      "id": "Q0170",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": -7708000000,
+      "donnee": -7708000000,
+      "juste": true
+    },
+    {
+      "id": "Q0171",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 9653000000,
+      "donnee": 9653000000,
+      "juste": true
+    },
+    {
+      "id": "Q0172",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 10764000000,
+      "donnee": 10764000000,
+      "juste": true
+    },
+    {
+      "id": "Q0173",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 12183000000,
+      "donnee": 12183000000,
+      "juste": true
+    },
+    {
+      "id": "Q0174",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 13744000000,
+      "donnee": 13744000000,
+      "juste": true
+    },
+    {
+      "id": "Q0175",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 15500000000,
+      "donnee": 15500000000,
+      "juste": true
+    },
+    {
+      "id": "Q0176",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 89714000000,
+      "donnee": 89714000000,
+      "juste": true
+    },
+    {
+      "id": "Q0177",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 98753000000,
+      "donnee": 98753000000,
+      "juste": true
+    },
+    {
+      "id": "Q0178",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 102699000000,
+      "donnee": 102699000000,
+      "juste": true
+    },
+    {
+      "id": "Q0179",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 100955000000,
+      "donnee": 100955000000,
+      "juste": true
+    },
+    {
+      "id": "Q0180",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 106833000000,
+      "donnee": 106833000000,
+      "juste": true
+    },
+    {
+      "id": "Q0181",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 105493000000,
+      "donnee": 105493000000,
+      "juste": true
+    },
+    {
+      "id": "Q0182",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 105362000000,
+      "donnee": 105362000000,
+      "juste": true
+    },
+    {
+      "id": "Q0183",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 104445000000,
+      "donnee": 104445000000,
+      "juste": true
+    },
+    {
+      "id": "Q0184",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 106970000000,
+      "donnee": 106970000000,
+      "juste": true
+    },
+    {
+      "id": "Q0185",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 106970000000,
+      "donnee": 106970000000,
+      "juste": true
+    },
+    {
+      "id": "Q0186",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 109985000000,
+      "donnee": 109985000000,
+      "juste": true
+    },
+    {
+      "id": "Q0187",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 110659000000,
+      "donnee": 110659000000,
+      "juste": true
+    },
+    {
+      "id": "Q0188",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 110659000000,
+      "donnee": 110659000000,
+      "juste": true
+    },
+    {
+      "id": "Q0189",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 91859000000,
+      "donnee": 91859000000,
+      "juste": true
+    },
+    {
+      "id": "Q0190",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 91322000000,
+      "donnee": 91322000000,
+      "juste": true
+    },
+    {
+      "id": "Q0191",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 95745000000,
+      "donnee": 95745000000,
+      "juste": true
+    },
+    {
+      "id": "Q0192",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 97053000000,
+      "donnee": 97053000000,
+      "juste": true
+    },
+    {
+      "id": "Q0193",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 97462000000,
+      "donnee": 97462000000,
+      "juste": true
+    },
+    {
+      "id": "Q0194",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 97585000000,
+      "donnee": 97585000000,
+      "juste": true
+    },
+    {
+      "id": "Q0195",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 102044000000,
+      "donnee": 102044000000,
+      "juste": true
+    },
+    {
+      "id": "Q0196",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 104241000000,
+      "donnee": 104241000000,
+      "juste": true
+    },
+    {
+      "id": "Q0197",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 103648000000,
+      "donnee": 103648000000,
+      "juste": true
+    },
+    {
+      "id": "Q0198",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 107327000000,
+      "donnee": 107327000000,
+      "juste": true
+    },
+    {
+      "id": "Q0199",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 108985000000,
+      "donnee": 108985000000,
+      "juste": true
+    },
+    {
+      "id": "Q0200",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 112748000000,
+      "donnee": 112748000000,
+      "juste": true
+    },
+    {
+      "id": "Q0201",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1340260000000,
+      "donnee": 1340260000000,
+      "juste": true
+    },
+    {
+      "id": "Q0202",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1339125000000,
+      "donnee": 1339125000000,
+      "juste": true
+    },
+    {
+      "id": "Q0203",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1444305000000,
+      "donnee": 1444305000000,
+      "juste": true
+    },
+    {
+      "id": "Q0204",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1443069000000,
+      "donnee": 1443069000000,
+      "juste": true
+    },
+    {
+      "id": "Q0205",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1443069000000,
+      "donnee": 1443069000000,
+      "juste": true
+    },
+    {
+      "id": "Q0206",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1433833000000,
+      "donnee": 1433833000000,
+      "juste": true
+    },
+    {
+      "id": "Q0207",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1459271000000,
+      "donnee": 1459271000000,
+      "juste": true
+    },
+    {
+      "id": "Q0208",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1512096000000,
+      "donnee": 1512096000000,
+      "juste": true
+    },
+    {
+      "id": "Q0209",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1522695000000,
+      "donnee": 1522695000000,
+      "juste": true
+    },
+    {
+      "id": "Q0210",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1572881000000,
+      "donnee": 1572881000000,
+      "juste": true
+    },
+    {
+      "id": "Q0211",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1508250000000,
+      "donnee": 1508250000000,
+      "juste": true
+    },
+    {
+      "id": "Q0212",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1568636000000,
+      "donnee": 1568636000000,
+      "juste": true
+    },
+    {
+      "id": "Q0213",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1595835000000,
+      "donnee": 1595835000000,
+      "juste": true
+    },
+    {
+      "id": "Q0214",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1722840000000,
+      "donnee": 1722840000000,
+      "juste": true
+    },
+    {
+      "id": "Q0215",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1734659000000,
+      "donnee": 1734659000000,
+      "juste": true
+    },
+    {
+      "id": "Q0216",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1780493000000,
+      "donnee": 1780493000000,
+      "juste": true
+    },
+    {
+      "id": "Q0217",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1797062000000,
+      "donnee": 1797062000000,
+      "juste": true
+    },
+    {
+      "id": "Q0218",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1786261000000,
+      "donnee": 1786261000000,
+      "juste": true
+    },
+    {
+      "id": "Q0219",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1837081000000,
+      "donnee": 1837081000000,
+      "juste": true
+    },
+    {
+      "id": "Q0220",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1815888000000,
+      "donnee": 1815888000000,
+      "juste": true
+    },
+    {
+      "id": "Q0221",
+      "entreprise": "SAN.MC",
+      "type": "lecture",
+      "attendue": 1867515000000,
+      "donnee": 1867515000000,
+      "juste": true
+    },
+    {
+      "id": "Q0222",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 3.15,
+      "donnee": 3.15,
+      "juste": true
+    },
+    {
+      "id": "Q0223",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 0.03,
+      "donnee": 0.03,
+      "juste": true
+    },
+    {
+      "id": "Q0224",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 2.07,
+      "donnee": 2.07,
+      "juste": true
+    },
+    {
+      "id": "Q0225",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 9.63,
+      "donnee": 9.63,
+      "juste": true
+    },
+    {
+      "id": "Q0226",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 13.5,
+      "donnee": 13.5,
+      "juste": true
+    },
+    {
+      "id": "Q0227",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": -12.87,
+      "donnee": -12.87,
+      "juste": true
+    },
+    {
+      "id": "Q0228",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": -194.97,
+      "donnee": -194.97,
+      "juste": true
+    },
+    {
+      "id": "Q0229",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 11.51,
+      "donnee": 11.51,
+      "juste": true
+    },
+    {
+      "id": "Q0230",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 13.18,
+      "donnee": 13.18,
+      "juste": true
+    },
+    {
+      "id": "Q0231",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 12.81,
+      "donnee": 12.81,
+      "juste": true
+    },
+    {
+      "id": "Q0232",
+      "entreprise": "SAN.MC",
+      "type": "evolution",
+      "attendue": 12.78,
+      "donnee": 12.78,
+      "juste": true
+    },
+    {
+      "id": "Q0233",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 4388000000,
+      "donnee": 4388000000,
+      "juste": true
+    },
+    {
+      "id": "Q0234",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 4800000000,
+      "donnee": 4800000000,
+      "juste": true
+    },
+    {
+      "id": "Q0235",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 8537000000,
+      "donnee": 8537000000,
+      "juste": true
+    },
+    {
+      "id": "Q0236",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 4410000000,
+      "donnee": 4410000000,
+      "juste": true
+    },
+    {
+      "id": "Q0237",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 2785000000,
+      "donnee": 2785000000,
+      "juste": true
+    },
+    {
+      "id": "Q0238",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 12330000000,
+      "donnee": 12330000000,
+      "juste": true
+    },
+    {
+      "id": "Q0239",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 6279000000,
+      "donnee": 6279000000,
+      "juste": true
+    },
+    {
+      "id": "Q0240",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 8484000000,
+      "donnee": 8484000000,
+      "juste": true
+    },
+    {
+      "id": "Q0241",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 5436000000,
+      "donnee": 5436000000,
+      "juste": true
+    },
+    {
+      "id": "Q0242",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 5618000000,
+      "donnee": 5618000000,
+      "juste": true
+    },
+    {
+      "id": "Q0243",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 7851000000,
+      "donnee": 7851000000,
+      "juste": true
+    },
+    {
+      "id": "Q0244",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 56268000000,
+      "donnee": 56268000000,
+      "juste": true
+    },
+    {
+      "id": "Q0245",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 58208000000,
+      "donnee": 58208000000,
+      "juste": true
+    },
+    {
+      "id": "Q0246",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 57722000000,
+      "donnee": 57722000000,
+      "juste": true
+    },
+    {
+      "id": "Q0247",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 58239000000,
+      "donnee": 58239000000,
+      "juste": true
+    },
+    {
+      "id": "Q0248",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 59035000000,
+      "donnee": 59035000000,
+      "juste": true
+    },
+    {
+      "id": "Q0249",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 56518000000,
+      "donnee": 56518000000,
+      "juste": true
+    },
+    {
+      "id": "Q0250",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 59230000000,
+      "donnee": 59230000000,
+      "juste": true
+    },
+    {
+      "id": "Q0251",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 63486000000,
+      "donnee": 63486000000,
+      "juste": true
+    },
+    {
+      "id": "Q0252",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 63252000000,
+      "donnee": 63252000000,
+      "juste": true
+    },
+    {
+      "id": "Q0253",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 63443000000,
+      "donnee": 63443000000,
+      "juste": true
+    },
+    {
+      "id": "Q0254",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 69031000000,
+      "donnee": 69031000000,
+      "juste": true
+    },
+    {
+      "id": "Q0255",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 71304000000,
+      "donnee": 71304000000,
+      "juste": true
+    },
+    {
+      "id": "Q0256",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 75152000000,
+      "donnee": 75152000000,
+      "juste": true
+    },
+    {
+      "id": "Q0257",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 72947000000,
+      "donnee": 72947000000,
+      "juste": true
+    },
+    {
+      "id": "Q0258",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 74353000000,
+      "donnee": 74353000000,
+      "juste": true
+    },
+    {
+      "id": "Q0259",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 72997000000,
+      "donnee": 72997000000,
+      "juste": true
+    },
+    {
+      "id": "Q0260",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 77857000000,
+      "donnee": 77857000000,
+      "juste": true
+    },
+    {
+      "id": "Q0261",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 70279000000,
+      "donnee": 70279000000,
+      "juste": true
+    },
+    {
+      "id": "Q0262",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 71710000000,
+      "donnee": 71710000000,
+      "juste": true
+    },
+    {
+      "id": "Q0263",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 102321000000,
+      "donnee": 102321000000,
+      "juste": true
+    },
+    {
+      "id": "Q0264",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 104679000000,
+      "donnee": 104679000000,
+      "juste": true
+    },
+    {
+      "id": "Q0265",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 99813000000,
+      "donnee": 99813000000,
+      "juste": true
+    },
+    {
+      "id": "Q0266",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 111408000000,
+      "donnee": 111408000000,
+      "juste": true
+    },
+    {
+      "id": "Q0267",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 112630000000,
+      "donnee": 112630000000,
+      "juste": true
+    },
+    {
+      "id": "Q0268",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 115819000000,
+      "donnee": 115819000000,
+      "juste": true
+    },
+    {
+      "id": "Q0269",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 114413000000,
+      "donnee": 114413000000,
+      "juste": true
+    },
+    {
+      "id": "Q0270",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 112321000000,
+      "donnee": 112321000000,
+      "juste": true
+    },
+    {
+      "id": "Q0271",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 120242000000,
+      "donnee": 120242000000,
+      "juste": true
+    },
+    {
+      "id": "Q0272",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 121826000000,
+      "donnee": 121826000000,
+      "juste": true
+    },
+    {
+      "id": "Q0273",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 126722000000,
+      "donnee": 126722000000,
+      "juste": true
+    },
+    {
+      "id": "Q0274",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 125353000000,
+      "donnee": 125353000000,
+      "juste": true
+    },
+    {
+      "id": "Q0275",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 126464000000,
+      "donnee": 126464000000,
+      "juste": true
+    },
+    {
+      "id": "Q0276",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 129755000000,
+      "donnee": 129755000000,
+      "juste": true
+    },
+    {
+      "id": "Q0277",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 132798000000,
+      "donnee": 132798000000,
+      "juste": true
+    },
+    {
+      "id": "Q0278",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 124959000000,
+      "donnee": 124959000000,
+      "juste": true
+    },
+    {
+      "id": "Q0279",
+      "entreprise": "SAN.PA",
+      "type": "lecture",
+      "attendue": 126805000000,
+      "donnee": 126805000000,
+      "juste": true
+    },
+    {
+      "id": "Q0280",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 9.39,
+      "donnee": 9.39,
+      "juste": true
+    },
+    {
+      "id": "Q0281",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 77.85,
+      "donnee": 77.85,
+      "juste": true
+    },
+    {
+      "id": "Q0282",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": -48.34,
+      "donnee": -48.34,
+      "juste": true
+    },
+    {
+      "id": "Q0283",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": -36.85,
+      "donnee": -36.85,
+      "juste": true
+    },
+    {
+      "id": "Q0284",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 342.73,
+      "donnee": 342.73,
+      "juste": true
+    },
+    {
+      "id": "Q0285",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": -49.08,
+      "donnee": -49.08,
+      "juste": true
+    },
+    {
+      "id": "Q0286",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 35.12,
+      "donnee": 35.12,
+      "juste": true
+    },
+    {
+      "id": "Q0287",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": -35.93,
+      "donnee": -35.93,
+      "juste": true
+    },
+    {
+      "id": "Q0288",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 3.35,
+      "donnee": 3.35,
+      "juste": true
+    },
+    {
+      "id": "Q0289",
+      "entreprise": "SAN.PA",
+      "type": "evolution",
+      "attendue": 39.75,
+      "donnee": 39.75,
+      "juste": true
+    },
+    {
+      "id": "Q0290",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 143421000000,
+      "donnee": 143421000000,
+      "juste": true
+    },
+    {
+      "id": "Q0291",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 127925000000,
+      "donnee": 127925000000,
+      "juste": true
+    },
+    {
+      "id": "Q0292",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 149099000000,
+      "donnee": 149099000000,
+      "juste": true
+    },
+    {
+      "id": "Q0293",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 4786000000,
+      "donnee": 4786000000,
+      "juste": true
+    },
+    {
+      "id": "Q0294",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 6206000000,
+      "donnee": 6206000000,
+      "juste": true
+    },
+    {
+      "id": "Q0295",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 8299000000,
+      "donnee": 8299000000,
+      "juste": true
+    },
+    {
+      "id": "Q0296",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 11550000000,
+      "donnee": 11550000000,
+      "juste": true
+    },
+    {
+      "id": "Q0297",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 11438000000,
+      "donnee": 11438000000,
+      "juste": true
+    },
+    {
+      "id": "Q0298",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": -7336000000,
+      "donnee": -7336000000,
+      "juste": true
+    },
+    {
+      "id": "Q0299",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 16366000000,
+      "donnee": 16366000000,
+      "juste": true
+    },
+    {
+      "id": "Q0300",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 21044000000,
+      "donnee": 21044000000,
+      "juste": true
+    },
+    {
+      "id": "Q0301",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 21510000000,
+      "donnee": 21510000000,
+      "juste": true
+    },
+    {
+      "id": "Q0302",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 16031000000,
+      "donnee": 16031000000,
+      "juste": true
+    },
+    {
+      "id": "Q0303",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 13357000000,
+      "donnee": 13357000000,
+      "juste": true
+    },
+    {
+      "id": "Q0304",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 93531000000,
+      "donnee": 93531000000,
+      "juste": true
+    },
+    {
+      "id": "Q0305",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 95409000000,
+      "donnee": 95409000000,
+      "juste": true
+    },
+    {
+      "id": "Q0306",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 101574000000,
+      "donnee": 101574000000,
+      "juste": true
+    },
+    {
+      "id": "Q0307",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 109960000000,
+      "donnee": 109960000000,
+      "juste": true
+    },
+    {
+      "id": "Q0308",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 114037000000,
+      "donnee": 114037000000,
+      "juste": true
+    },
+    {
+      "id": "Q0309",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 123686000000,
+      "donnee": 123686000000,
+      "juste": true
+    },
+    {
+      "id": "Q0310",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 120263000000,
+      "donnee": 120263000000,
+      "juste": true
+    },
+    {
+      "id": "Q0311",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 118114000000,
+      "donnee": 118114000000,
+      "juste": true
+    },
+    {
+      "id": "Q0312",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 120358000000,
+      "donnee": 120358000000,
+      "juste": true
+    },
+    {
+      "id": "Q0313",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119224000000,
+      "donnee": 119224000000,
+      "juste": true
+    },
+    {
+      "id": "Q0314",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119305000000,
+      "donnee": 119305000000,
+      "juste": true
+    },
+    {
+      "id": "Q0315",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 114434000000,
+      "donnee": 114434000000,
+      "juste": true
+    },
+    {
+      "id": "Q0316",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 103539000000,
+      "donnee": 103539000000,
+      "juste": true
+    },
+    {
+      "id": "Q0317",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 106085000000,
+      "donnee": 106085000000,
+      "juste": true
+    },
+    {
+      "id": "Q0318",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 111685000000,
+      "donnee": 111685000000,
+      "juste": true
+    },
+    {
+      "id": "Q0319",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 110576000000,
+      "donnee": 110576000000,
+      "juste": true
+    },
+    {
+      "id": "Q0320",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 114999000000,
+      "donnee": 114999000000,
+      "juste": true
+    },
+    {
+      "id": "Q0321",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119855000000,
+      "donnee": 119855000000,
+      "juste": true
+    },
+    {
+      "id": "Q0322",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119997000000,
+      "donnee": 119997000000,
+      "juste": true
+    },
+    {
+      "id": "Q0323",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 114570000000,
+      "donnee": 114570000000,
+      "juste": true
+    },
+    {
+      "id": "Q0324",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 118444000000,
+      "donnee": 118444000000,
+      "juste": true
+    },
+    {
+      "id": "Q0325",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 116452000000,
+      "donnee": 116452000000,
+      "juste": true
+    },
+    {
+      "id": "Q0326",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119453000000,
+      "donnee": 119453000000,
+      "juste": true
+    },
+    {
+      "id": "Q0327",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 121143000000,
+      "donnee": 121143000000,
+      "juste": true
+    },
+    {
+      "id": "Q0328",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 120027000000,
+      "donnee": 120027000000,
+      "juste": true
+    },
+    {
+      "id": "Q0329",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 120255000000,
+      "donnee": 120255000000,
+      "juste": true
+    },
+    {
+      "id": "Q0330",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 120421000000,
+      "donnee": 120421000000,
+      "juste": true
+    },
+    {
+      "id": "Q0331",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 119002000000,
+      "donnee": 119002000000,
+      "juste": true
+    },
+    {
+      "id": "Q0332",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 117523000000,
+      "donnee": 117523000000,
+      "juste": true
+    },
+    {
+      "id": "Q0333",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 224484000000,
+      "donnee": 224484000000,
+      "juste": true
+    },
+    {
+      "id": "Q0334",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 230978000000,
+      "donnee": 230978000000,
+      "juste": true
+    },
+    {
+      "id": "Q0335",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 233905000000,
+      "donnee": 233905000000,
+      "juste": true
+    },
+    {
+      "id": "Q0336",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 242631000000,
+      "donnee": 242631000000,
+      "juste": true
+    },
+    {
+      "id": "Q0337",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 257016000000,
+      "donnee": 257016000000,
+      "juste": true
+    },
+    {
+      "id": "Q0338",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 252005000000,
+      "donnee": 252005000000,
+      "juste": true
+    },
+    {
+      "id": "Q0339",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 256762000000,
+      "donnee": 256762000000,
+      "juste": true
+    },
+    {
+      "id": "Q0340",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 264863000000,
+      "donnee": 264863000000,
+      "juste": true
+    },
+    {
+      "id": "Q0341",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 267500000000,
+      "donnee": 267500000000,
+      "juste": true
+    },
+    {
+      "id": "Q0342",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 273294000000,
+      "donnee": 273294000000,
+      "juste": true
+    },
+    {
+      "id": "Q0343",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 263184000000,
+      "donnee": 263184000000,
+      "juste": true
+    },
+    {
+      "id": "Q0344",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 259405000000,
+      "donnee": 259405000000,
+      "juste": true
+    },
+    {
+      "id": "Q0345",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 266132000000,
+      "donnee": 266132000000,
+      "juste": true
+    },
+    {
+      "id": "Q0346",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 269158000000,
+      "donnee": 269158000000,
+      "juste": true
+    },
+    {
+      "id": "Q0347",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 272707000000,
+      "donnee": 272707000000,
+      "juste": true
+    },
+    {
+      "id": "Q0348",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 293458000000,
+      "donnee": 293458000000,
+      "juste": true
+    },
+    {
+      "id": "Q0349",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 324579000000,
+      "donnee": 324579000000,
+      "juste": true
+    },
+    {
+      "id": "Q0350",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 333406000000,
+      "donnee": 333406000000,
+      "juste": true
+    },
+    {
+      "id": "Q0351",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 303864000000,
+      "donnee": 303864000000,
+      "juste": true
+    },
+    {
+      "id": "Q0352",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 293032000000,
+      "donnee": 293032000000,
+      "juste": true
+    },
+    {
+      "id": "Q0353",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 281019000000,
+      "donnee": 281019000000,
+      "juste": true
+    },
+    {
+      "id": "Q0354",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 283654000000,
+      "donnee": 283654000000,
+      "juste": true
+    },
+    {
+      "id": "Q0355",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 283133000000,
+      "donnee": 283133000000,
+      "juste": true
+    },
+    {
+      "id": "Q0356",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 279488000000,
+      "donnee": 279488000000,
+      "juste": true
+    },
+    {
+      "id": "Q0357",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 285487000000,
+      "donnee": 285487000000,
+      "juste": true
+    },
+    {
+      "id": "Q0358",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 291057000000,
+      "donnee": 291057000000,
+      "juste": true
+    },
+    {
+      "id": "Q0359",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 292817000000,
+      "donnee": 292817000000,
+      "juste": true
+    },
+    {
+      "id": "Q0360",
+      "entreprise": "TTE.PA",
+      "type": "lecture",
+      "attendue": 291055000000,
+      "donnee": 291055000000,
+      "juste": true
+    },
+    {
+      "id": "Q0361",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": -10.8,
+      "donnee": -10.8,
+      "juste": true
+    },
+    {
+      "id": "Q0362",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 16.55,
+      "donnee": 16.55,
+      "juste": true
+    },
+    {
+      "id": "Q0363",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 29.67,
+      "donnee": 29.67,
+      "juste": true
+    },
+    {
+      "id": "Q0364",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 33.73,
+      "donnee": 33.73,
+      "juste": true
+    },
+    {
+      "id": "Q0365",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 39.17,
+      "donnee": 39.17,
+      "juste": true
+    },
+    {
+      "id": "Q0366",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": -0.97,
+      "donnee": -0.97,
+      "juste": true
+    },
+    {
+      "id": "Q0367",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": -164.14,
+      "donnee": -164.14,
+      "juste": true
+    },
+    {
+      "id": "Q0368",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 28.58,
+      "donnee": 28.58,
+      "juste": true
+    },
+    {
+      "id": "Q0369",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": 2.21,
+      "donnee": 2.21,
+      "juste": true
+    },
+    {
+      "id": "Q0370",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": -25.47,
+      "donnee": -25.47,
+      "juste": true
+    },
+    {
+      "id": "Q0371",
+      "entreprise": "TTE.PA",
+      "type": "evolution",
+      "attendue": -16.68,
+      "donnee": -16.68,
+      "juste": true
+    }
+  ]
+}

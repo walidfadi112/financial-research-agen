@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "ticker": "SAN.MC",
+    "runs": 5,
+    "completes": 5,
+    "taux_completion_pct": 100.0,
+    "verdicts": {
+      "sous-évaluée": 5
+    },
+    "verdict_majoritaire": "sous-évaluée",
+    "stabilite_verdict_pct": 100.0,
+    "valeur_min": 13.98,
+    "valeur_max": 13.98,
+    "valeur_moyenne": 13.98,
+    "beta_min": 0.95,
+    "beta_max": 0.95
+  },
+  "detail": [
+    {
+      "pb_juste": 1.7767,
+      "valeur": 13.98,
+      "ecart_pct": 36.12,
+      "verdict": "sous-évaluée",
+      "beta": 0.95,
+      "g": 0.02
+    },
+    {
+      "pb_juste": 1.7767,
+      "valeur": 13.98,
+      "ecart_pct": 36.12,
+      "verdict": "sous-évaluée",
+      "beta": 0.95,
+      "g": 0.02
+    },
+    {
+      "pb_juste": 1.7767,
+      "valeur": 13.98,
+      "ecart_pct": 36.12,
+      "verdict": "sous-évaluée",
+      "beta": 0.95,
+      "g": 0.02
+    },
+    {
+      "pb_juste": 1.7767,
+      "valeur": 13.98,
+      "ecart_pct": 36.12,
+      "verdict": "sous-évaluée",
+      "beta": 0.95,
+      "g": 0.02
+    },
+    {
+      "pb_juste": 1.7767,
+      "valeur": 13.98,
+      "ecart_pct": 36.12,
+      "verdict": "sous-évaluée",
+      "beta": 0.95,
+      "g": 0.02
+    }
+  ]
+}
